@@ -420,7 +420,7 @@ const Outro = (t: number, a: number) => { const end = k(t, E(27) + 0.5, 0.8);
       <div style={{ marginTop: 50, width: 1500, textAlign: "center", fontFamily: "InterX", fontWeight: 600, fontSize: 19, lineHeight: 1.55, color: "rgba(255,255,255,0.7)" }}>
         Photos — Wikimedia Commons: Benh LIEU SONG (CC BY-SA 3.0) · Jorge Royan (CC BY-SA 3.0) · Tristan Nitot (CC BY-SA 2.5) · Diliff, edited by Fir0002 (CC BY 2.5) · Jebulon (CC0) ·
         Victor R. Ruiz (CC BY-SA 2.0) · Asticoco (CC BY-SA 4.0) · USMC Archives (CC BY 2.0) · Nadar, L.-É. Durandelle, Théophile Féau, M. Koechlin & É. Nouguier, Bachrach Studios, 1889 and 1914 prints (public domain).
-        3D robot “RobotExpressive” by Tomás Laulhé (CC0). Voice: Piper (en_US ryan).</div>
+        3D robot “RobotExpressive” by Tomás Laulhé (CC0). Voice: Piper (en_US lessac).</div>
     </AbsoluteFill>}
   </>; };
 
